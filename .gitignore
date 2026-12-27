@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!splitter.py
+!gitsafe.py
+!runner.py
+!gui.py
+!delete_guard.ts
